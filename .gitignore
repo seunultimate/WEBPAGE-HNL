@@ -1,0 +1,8 @@
+image slider.html
+/AppData/
+# Exclude other common Windows system/cache files if needed (optional)
+AppData/Local/Application Data/
+AppData/Local/History/
+AppData/Local/Microsoft/Windows/INetCache/Content.IE5/
+AppData/Local/Microsoft/Windows/Temporary Internet Files/
+.vs/

@@ -1,0 +1,243 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+    height: 50px;
+}
+body{
+    background-image: url(blue-psychedelic-paper-shapes.jpg.jpeg);
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+.container{
+    width: 1140px;
+    margin: auto;
+}
+.brand{
+    line-height: 50px;
+    padding: 5px;
+    font-size: 30px;
+    float: left;
+    color: white;
+}
+.list{
+    float: right;
+    line-height: 20px;
+    padding: 5px;
+}
+.list li{
+    list-style: none;
+    display: inline-block;
+    padding: 5px;
+}
+.active{
+    background: #ffc127;
+    padding: 10px 20px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+}
+.nav-item{
+    padding: 10px 20px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+}
+.nav-item:hover{
+    background: #ffc127;
+    color: white;
+}
+.content h1{
+    font-size: 50px;
+    color: #ffc127;
+}
+.content{
+    padding: 5px;
+    position: absolute;
+    transform: translateY(-50%);
+    top: 45%;
+}
+.content p{
+    color: white;
+    width: 420px;
+    padding-top: 15px;
+}
+button{
+    margin-top: 18px;
+    padding: 10px;
+    border: none;
+    background: none;
+    color: white;
+    border-radius: 7px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.radio{
+    margin-top: 18px;
+    padding: 10px;
+    border: none;
+    background: #ffc127;
+    color: white;
+    border-radius: 7px;
+    font-size: 18px;
+    cursor: pointer;
+}
+h4{
+    margin-top: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.dropdown-menu{
+    display: none ;
+    position: absolute;
+    background-color: #ffc127;
+    min-width: 80%;
+    left: 0;
+
+}
+.dropdown-menu a {
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+}
+.dropdown-menu a:hover{
+    color: white;
+    text-align: left;
+}
+.dropdown:hover .dropdown-menu {
+    display: block;
+    text-align: center;
+}
+.dropdown{
+    margin-top: 22px;
+    position: relative;
+    text-decoration: none;
+    color: white;
+    margin-right: 0px;   
+}
+.dropdown:hover{
+    color: #ffc127;
+    background: #ffc127;
+    
+}
+
+
+
+
+
+
+
+
+
+footer{
+    background: grey ;
+    padding-top: 80px;
+    margin-top: 1800px;
+    color: white;
+}
+.container{
+    width: 1140px;
+    margin: auto;
+    display: flex;
+    justify-content: left;
+}
+.footer-content{
+    width: 33.3;
+}
+h2{
+    font-size: 28px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.footer-content{
+    width: 190px;
+    margin: auto;
+    padding: 7px;
+}
+.footer-content ul{
+    text-align: center;
+}
+.list{
+    padding: 0;
+}
+.list li{
+    width: auto;
+    text-align: center;
+    list-style-type: none;
+    padding: 7px;
+    position: relative;
+}
+.list li ::before{
+    content: '';
+    position: relative;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 100%;
+    width: 0;
+    height: 2px;
+    background: #f18930;
+    transition-duration: .5s;
+}
+.list li :hover ::before{
+    width: 70px;
+} 
+.social-icons{
+    text-align: center;
+    padding: 0;
+}
+.social-icons li{
+    display: inline-block;
+    text-align: center;
+    padding: 5px;
+}
+.social-icons i{
+    color: white;
+    font-size: 25px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a :hover{
+    color: #f18930;
+}
+.social-icons i :hover{
+    color: #f18930;
+}
+.bottom-bar{
+    background: #f18930;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 50px; 
+}
+.bottom-bar p{
+    color: #343434;
+    margin: 0;
+    font-size: 16px;
+    padding: 7px;
+}
+.flex-container{
+    display: flex;
+    align-items: left;
+    gap: 200px;
+}
+.image{
+    width: 120px;
+    height: 100px;
+    align-items: right;
+}
